@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8">
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+
+  <!-- Scripts -->
+  <script defer src="../js/main.js"></script>
+  <script defer src="../js/prestar.js"></script>
+
+  <title>Biblioteca Virtual</title>
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+
+<body>
+
+  <header class="text-center p-3">
+    <h1>📚 Biblioteca LitWorld</h1>
+  </header>
+
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+    <div class="container">
+
+      <a class="navbar-brand" href="../index.html">📚 LitWorld</a>
+
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarBiblioteca">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="navbarBiblioteca">
+        <ul class="navbar-nav ms-auto">
+
+          <li class="nav-item">
+            <a class="nav-link" href="../index.html">Inicio</a>
+          </li>
+
+          <li class="nav-item">
+            <a class="nav-link" href="agregar.html">Agregar Libro</a>
+          </li>
+
+          <li class="nav-item">
+            <a class="nav-link" href="prestar.html">Prestar Libro</a>
+          </li>
+
+          <li class="nav-item">
+            <a class="nav-link" href="editar.html">Editar Libro</a>
+          </li>
+
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <div class="container mt-5">
+    <div class="row">
+
+      <!-- Buscar libro para prestar -->
+      <div class="col-md-4">
+        <div class="card p-3 shadow mb-4">
+
+          <h4 class="text-center">Buscar libro a prestar</h4>
+
+          <form id="formPrestar">
+
+            <input class="form-control mb-2" type="text" id="tituloPrestar" placeholder="Título del libro">
+
+            <!-- nombre del cliente -->
+            <input class="form-control mb-3" type="text" id="cliente" placeholder="Nombre del cliente">
+
+            <button type="submit" class="btn btn-outline-primary w-100 mb-3">
+              Buscar
+            </button>
+
+          </form>
+
+          <!-- resultados de búsqueda -->
+          <div id="listaResultados"></div>
+
+        </div>
+      </div>
+
+      <!-- Buscar libro para devolver -->
+      <div class="col-md-4">
+        <div class="card p-3 shadow mb-4">
+
+          <h4 class="text-center">Buscar libro a devolver</h4>
+
+          <form id="formDevolver">
+            <input class="form-control mb-3" type="text" id="tituloDevolver" placeholder="Título del libro">
+
+            <button type="submit" class="btn btn-outline-primary w-100 mb-3">
+              Buscar
+            </button>
+          </form>
+
+          <!-- resultados de devolución -->
+          <div id="listaDevolver"></div>
+
+        </div>
+      </div>
+
+      <!-- Libros actualmente prestados -->
+      <div class="col-md-4">
+        <div class="card p-3 shadow">
+
+          <h4 class="text-center">Libros prestados</h4>
+
+          <div id="listaPrestados"></div>
+
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+</body>
+
+</html>

@@ -1,0 +1,162 @@
+[
+    {
+        "id": 1,
+        "titulo": "1984",
+        "autor": "George Orwell",
+        "genero": "Distopía",
+        "prestado": false,
+        "cliente": null
+    },
+    {
+        "id": 2,
+        "titulo": "Fahrenheit 451",
+        "autor": "Ray Bradbury",
+        "genero": "Ciencia ficción",
+        "prestado": false,
+        "cliente": null
+    },
+    {
+        "id": 3,
+        "titulo": "El Gran Gatsby",
+        "autor": "F. Scott Fitzgerald",
+        "genero": "Ficción",
+        "prestado": false,
+        "cliente": null
+    },
+    {
+        "id": 4,
+        "titulo": "Matar a un ruiseñor",
+        "autor": "Harper Lee",
+        "genero": "Ficción",
+        "prestado": false,
+        "cliente": null
+    },
+    {
+        "id": 5,
+        "titulo": "Los miserables",
+        "autor": "Víctor Hugo",
+        "genero": "Ficción",
+        "prestado": false,
+        "cliente": null
+    },
+    {
+        "id": 6,
+        "titulo": "Cien años de soledad",
+        "autor": "Gabriel García Márquez",
+        "genero": "Realismo mágico",
+        "prestado": false,
+        "cliente": null
+    },
+    {
+        "id": 7,
+        "titulo": "En busca del tiempo perdido",
+        "autor": "Marcel Proust",
+        "genero": "Ficción de vivencias",
+        "prestado": false,
+        "cliente": null
+    },
+    {
+        "id": 8,
+        "titulo": "El retrato de Dorian Gray",
+        "autor": "Oscar Wilde",
+        "genero": "Novela gótica",
+        "prestado": false,
+        "cliente": null
+    },
+    {
+        "id": 9,
+        "titulo": "El viejo y el mar",
+        "autor": "Ernest Hemingway",
+        "genero": "Novela marina",
+        "prestado": false,
+        "cliente": null
+    },
+    {
+        "id": 10,
+        "titulo": "El Hobbit",
+        "autor": "J.R.R. Tolkien",
+        "genero": "Fantasía",
+        "prestado": false,
+        "cliente": null
+    },
+    {
+        "id": 11,
+        "titulo": "El Señor de los Anillos",
+        "autor": "J.R.R. Tolkien",
+        "genero": "Fantasía",
+        "prestado": false,
+        "cliente": null
+    },
+    {
+        "id": 12,
+        "titulo": "El Código Da Vinci",
+        "autor": "Dan Brown",
+        "genero": "Thriller",
+        "prestado": false,
+        "cliente": null
+    },
+    {
+        "id": 13,
+        "titulo": "El Alquimista",
+        "autor": "Paulo Coelho",
+        "genero": "Ficción espiritual",
+        "prestado": false,
+        "cliente": null
+    },
+    {
+        "id": 14,
+        "titulo": "El Principito",
+        "autor": "Antoine de Saint-Exupéry",
+        "genero": "Fábula",
+        "prestado": false,
+        "cliente": null
+    },
+    {
+        "id": 15,
+        "titulo": "El Diario de Ana Frank",
+        "autor": "Ana Frank",
+        "genero": "Autobiografía",
+        "prestado": false,
+        "cliente": null
+    },
+    {
+        "id": 16,
+        "titulo": "El hacedor",
+        "autor": "Jorge Luis Borges",
+        "genero": "Cuentos",
+        "prestado": false,
+        "cliente": null
+    },
+    {
+        "id": 17,
+        "titulo": "El amor en los tiempos del cólera",
+        "autor": "Gabriel García Márquez",
+        "genero": "Realismo mágico",
+        "prestado": false,
+        "cliente": null
+    },
+    {
+        "id": 18,
+        "titulo": "El nombre de la rosa",
+        "autor": "Umberto Eco",
+        "genero": "Novela histórica",
+        "prestado": false,
+        "cliente": null
+    },
+    {
+        "id": 19,
+        "titulo": "El psicoanalista",
+        "autor": "John Katzenbach",
+        "genero": "Thriller psicológico",
+        "prestado": false,
+        "cliente": null
+    },
+    {
+        "id": 20,
+        "titulo": "La narración de Arthur Gordon Pym",
+        "autor": "Edgar Allan Poe",
+        "genero": "Novela marina",
+        "prestado": false,
+        "cliente": null
+    }
+]
